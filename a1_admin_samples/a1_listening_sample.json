@@ -1,0 +1,51 @@
+{
+  "chapter_name": "Begrüßung (Greetings) - Listening",
+  "description": "Beginner listening practice for simple greetings and introductions. Teacher style.",
+  "contents": [
+    {
+      "title": "Dialogue 1: Hallo Nina",
+      "content_type": "dialogue",
+      "audio_name": "NWn_A1_KB_Audio_1-001.mp3",
+      "transcript": "A: Hallo Nina.\nB: Hallo Niklas.\nA: Wie geht's?\nB: Danke, sehr gut. Und dir?\nA: Ganz gut, danke.",
+      "subtitles": [
+        {"start": 3,"end": 4,"text": "Hallo Nina."},
+        {"start": 5,"end": 6,"text": "Hallo Niklas."},
+        {"start": 6,"end": 6.7,"text": "Wie geht's?"},
+        {"start": 7,"end": 9,"text": "Danke, sehr gut."},
+        {"start": 9,"end": 10,"text": "Und dir?"},
+        {"start": 10.5,"end": 12,"text": "Ganz gut, danke."}
+      ],
+      "questions": [
+        {
+          "type": "listen_choose_image",
+          "question": "Which image best represents 'Sehr gut' (Very good)?",
+          "options": [
+            { "text": "Happy", "image_name": "happy_face.jpg" },
+            { "text": "Sad", "image_name": "sad_face.jpg" }
+          ],
+          "correct": "Happy"
+        },
+        {
+          "type": "dialogue_fill_dropdown",
+          "dialogue": [
+            { "speaker": "A", "text": "Hallo Nina." },
+            { "speaker": "B", "text": "Hallo Niklas." },
+            { "speaker": "A", "text": null, "options": ["Wie geht's?", "Wie heißt du?"], "correct": 0 },
+            { "speaker": "B", "text": null, "options": ["Guten Morgen", "Danke, sehr gut."], "correct": 1 }
+          ]
+        },
+        {
+          "type": "listen_choose_word",
+          "question": "What phrase did Nina use to ask Niklas how he is doing?",
+          "options": ["Wie geht's?", "Was machst du?", "Und dir?"],
+          "correct": "Und dir?"
+        },
+        {
+          "type": "true_false",
+          "question": "Nina answers that she is doing very well (sehr gut).",
+          "correct": true
+        }
+      ]
+    }
+  ]
+}

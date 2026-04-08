@@ -1,0 +1,54 @@
+{
+  "chapter_name": "Listening Testing",
+  "description": "Multi-screen listening chapter",
+  "contents": [
+    {
+      "title": "Word Recognition 1",
+      "content_type": "Word",
+      "audio_name": "hallo.mp3",
+      "transcript":"",
+      "subtitles": "",
+      "questions": [
+        {
+          "type": "listen_select_dropdown",
+          "question": "Choose from dropdown:",
+          "options": ["Hallo", "Hello"],
+          "correct": "Hallo"
+        }
+      ]
+    },
+    {
+      "title": "Word Recognition 2",
+      "content_type": "Word",
+      "audio_name": "morgen.mp3",
+      "transcript": "",
+      "questions": [
+        {
+          "type": "listen_choose_word",
+          "question": "What word do you hear?",
+          "options": [
+            { "text":"incorrect", "audio_name": "hallo.mp3" },
+            { "text":"correct", "audio_name": "morgen.mp3"}
+          ],
+          "correct": "correct"
+        }
+      ]
+    },
+    {
+      "title": "Dialogue",
+      "content_type": "dialogue",
+      "audio_name": "NWn_A1_KB_Audio_1-001.mp3",
+      "transcript": "",
+      "questions": [
+        {
+          "type": "listen_choose_word",
+          "question": "What is the first word do you hear?",
+          "options": [
+            "Hallo Nina", "Hallo Niklas"
+          ],
+          "correct": "Hallo Nina"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,364 @@
+{
+  "chapter_name": "Alltag und Schule - A1 Testpaket",
+  "prerequisites": [
+    "Im Klassenzimmer - Fragen und Antworten",
+    "Ein Schultag in Berlin"
+  ],
+  "levels": [
+    {
+      "level": 1,
+      "sets": [
+        {
+          "set_number": 1,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "Ich ___ heute in die Schule.",
+              "options": ["gehe", "geht", "gehst", "gehen"],
+              "correct": "gehe"
+            },
+            {
+              "type": "true_false",
+              "question": "'Wer' fragt nach einer Person.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Der Unterricht beginnt um ___ Uhr.",
+              "correct": "8"
+            }
+          ]
+        },
+        {
+          "set_number": 2,
+          "questions": [
+            {
+              "type": "fill_options",
+              "question": "Wir trinken in der Pause ___.",
+              "options": ["Tee", "Auto", "Fenster", "Kreide"],
+              "correct": "Tee"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["du", "heute", "Kommst", "spaeter"],
+              "correct_order": ["Kommst", "du", "heute", "spaeter"]
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Ich gehen nach Hause.",
+              "correct_sentence": "Ich gehe nach Hause."
+            }
+          ]
+        },
+        {
+          "set_number": 3,
+          "questions": [
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Lehrer", "en": "teacher" },
+                { "de": "Buch", "en": "book" },
+                { "de": "Schule", "en": "school" }
+              ]
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Welche sind Zeitwoerter?",
+              "options": ["heute", "morgen", "blau", "jetzt"],
+              "correct": ["heute", "morgen", "jetzt"]
+            },
+            {
+              "type": "true_false",
+              "question": "In einer Ja/Nein-Frage steht das Verb am Ende.",
+              "correct": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "sets": [
+        {
+          "set_number": 1,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "Wo machst du Hausaufgaben?",
+              "options": ["In der Bibliothek", "Mit dem Bus", "Um 8 Uhr", "Heute"],
+              "correct": "In der Bibliothek"
+            },
+            {
+              "type": "fill_typing",
+              "question": "Am Abend rufe ich meine ___ an.",
+              "correct": "Familie"
+            },
+            {
+              "type": "true_false",
+              "question": "Lea trinkt in der Pause Kaffee.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "set_number": 2,
+          "questions": [
+            {
+              "type": "fill_options",
+              "question": "Der Bus hat ____.",
+              "options": ["Verspaetung", "Hausaufgaben", "Telefon", "Fenster"],
+              "correct": "Verspaetung"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Ich", "meine", "Familie", "rufe", "an"],
+              "correct_order": ["Ich", "rufe", "meine", "Familie", "an"]
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Wir ist muede.",
+              "correct_sentence": "Wir sind muede."
+            }
+          ]
+        },
+        {
+          "set_number": 3,
+          "questions": [
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "heute", "en": "today" },
+                { "de": "morgen", "en": "tomorrow" },
+                { "de": "gestern", "en": "yesterday" }
+              ]
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Welche Woerter passen zum Unterricht?",
+              "options": ["Lehrer", "Buch", "Auto", "Tafel"],
+              "correct": ["Lehrer", "Buch", "Tafel"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Wo' fragt nach einem Ort.",
+              "correct": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "sets": [
+        {
+          "set_number": 1,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "Welcher Satz ist korrekt?",
+              "options": ["Ich lernt Deutsch.", "Ich lerne Deutsch.", "Ich lernen Deutsch.", "Ich lernst Deutsch."],
+              "correct": "Ich lerne Deutsch."
+            },
+            {
+              "type": "fill_typing",
+              "question": "Im Kurs spreche ich nur ___.",
+              "correct": "Deutsch"
+            },
+            {
+              "type": "true_false",
+              "question": "'Wann' fragt nach der Zeit.",
+              "correct": true
+            }
+          ]
+        },
+        {
+          "set_number": 2,
+          "questions": [
+            {
+              "type": "fill_options",
+              "question": "Nach dem Unterricht gehe ich in die ___.",
+              "options": ["Bibliothek", "Kueche", "Garage", "Bruecke"],
+              "correct": "Bibliothek"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["wir", "deutsch", "lernen", "heute"],
+              "correct_order": ["wir", "lernen", "heute", "deutsch"]
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Du geht heute spaeter.",
+              "correct_sentence": "Du gehst heute spaeter."
+            }
+          ]
+        },
+        {
+          "set_number": 3,
+          "questions": [
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "fragen", "en": "to ask" },
+                { "de": "antworten", "en": "to answer" },
+                { "de": "lernen", "en": "to learn" }
+              ]
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Welche Saetze sind Fragen?",
+              "options": ["Wo wohnst du?", "Ich wohne in Berlin.", "Lernst du heute?", "Wir trinken Tee."],
+              "correct": ["Wo wohnst du?", "Lernst du heute?"]
+            },
+            {
+              "type": "true_false",
+              "question": "In Aussagen steht das Verb oft auf Position 2.",
+              "correct": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "sets": [
+        {
+          "set_number": 1,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "Welches Fragewort passt? ___ beginnt der Kurs?",
+              "options": ["Wann", "Wer", "Was", "Warum"],
+              "correct": "Wann"
+            },
+            {
+              "type": "fill_typing",
+              "question": "Ich esse ein ____ in der Pause.",
+              "correct": "Brot"
+            },
+            {
+              "type": "true_false",
+              "question": "Amir bringt ein neues Buch mit.",
+              "correct": true
+            }
+          ]
+        },
+        {
+          "set_number": 2,
+          "questions": [
+            {
+              "type": "fill_options",
+              "question": "Ich reserviere den ___ 3.",
+              "options": ["Raum", "Tisch", "Stuhl", "Bus"],
+              "correct": "Raum"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["um", "beginnt", "Der", "Unterricht", "8", "Uhr"],
+              "correct_order": ["Der", "Unterricht", "beginnt", "um", "8", "Uhr"]
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Wir trinkst Tee.",
+              "correct_sentence": "Wir trinken Tee."
+            }
+          ]
+        },
+        {
+          "set_number": 3,
+          "questions": [
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Pause", "en": "break" },
+                { "de": "Unterricht", "en": "class" },
+                { "de": "Hausaufgabe", "en": "homework" }
+              ]
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Was passt zu Schule?",
+              "options": ["Lehrer", "Bibliothek", "Banane", "Kurs"],
+              "correct": ["Lehrer", "Bibliothek", "Kurs"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Warum' fragt nach einem Grund.",
+              "correct": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "sets": [
+        {
+          "set_number": 1,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "Welcher Satz ist eine korrekte Frage?",
+              "options": ["Du lernst heute?", "Lernst du heute?", "Heute du lernst?", "Lernst heute du?"],
+              "correct": "Lernst du heute?"
+            },
+            {
+              "type": "fill_typing",
+              "question": "Nach dem Kurs mache ich ____.",
+              "correct": "Hausaufgaben"
+            },
+            {
+              "type": "true_false",
+              "question": "Im SMS-Text schreibt Amir, dass er frueher kommt.",
+              "correct": false
+            }
+          ]
+        },
+        {
+          "set_number": 2,
+          "questions": [
+            {
+              "type": "fill_options",
+              "question": "Am Abend ____ ich meine Familie an.",
+              "options": ["rufe", "rufst", "ruft", "rufen"],
+              "correct": "rufe"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["in", "ich", "der", "Bibliothek", "lerne"],
+              "correct_order": ["ich", "lerne", "in", "der", "Bibliothek"]
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Er lernen Deutsch im Kurs.",
+              "correct_sentence": "Er lernt Deutsch im Kurs."
+            }
+          ]
+        },
+        {
+          "set_number": 3,
+          "questions": [
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "anrufen", "en": "to call" },
+                { "de": "beginnen", "en": "to begin" },
+                { "de": "reservieren", "en": "to reserve" }
+              ]
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Welche Antworten sind sinnvolle Zeitangaben?",
+              "options": ["um 8 Uhr", "heute", "im Buch", "morgen"],
+              "correct": ["um 8 Uhr", "heute", "morgen"]
+            },
+            {
+              "type": "true_false",
+              "question": "Lea lernt Deutsch in einer Sprachschule.",
+              "correct": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

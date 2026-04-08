@@ -1,0 +1,825 @@
+{
+  "chapter_name": "A1 Final Test – Greetings & Introductions",
+  "prerequisites": ["Basic Vocabulary"],
+  "levels": [
+    {
+      "level": 1,
+      "sets": [
+        {
+          "set_number": 1,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'Hallo' in English?",
+              "options": ["Hello", "Bye", "Thanks", "Please"],
+              "correct": "Hello"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all greetings:",
+              "options": ["Hallo", "Guten Morgen", "Auto", "Buch"],
+              "correct": ["Hallo", "Guten Morgen"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Tschüss' means 'Bye'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Ich ___ Anna.",
+              "correct": "bin"
+            },
+            {
+              "type": "fill_options",
+              "question": "Ich ___ Max.",
+              "options": ["bin", "bist", "ist", "sind"],
+              "correct": "bin"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Ich", "bin", "Tom"],
+              "correct_order": ["Ich", "bin", "Tom"],
+              "hint_en": "I am Tom"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Ich bist Maria.",
+              "correct_sentence": "Ich bin Maria.",
+              "hint_en": "I am Maria"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Hallo", "en": "Hello" },
+                { "de": "Tschüss", "en": "Bye" }
+              ]
+            }
+          ]
+        },
+
+        {
+          "set_number": 2,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'Guten Abend' in English?",
+              "options": ["Good morning", "Good evening", "Good night", "Hello"],
+              "correct": "Good evening"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all farewells:",
+              "options": ["Auf Wiedersehen", "Tschüss", "Haus", "Baum"],
+              "correct": ["Auf Wiedersehen", "Tschüss"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Guten Tag' means 'Good day'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Das ___ Anna.",
+              "correct": "ist"
+            },
+            {
+              "type": "fill_options",
+              "question": "Das ___ mein Freund.",
+              "options": ["bin", "bist", "ist", "sind"],
+              "correct": "ist"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Das", "ist", "Paul"],
+              "correct_order": ["Das", "ist", "Paul"],
+              "hint_en": "This is Paul"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Das bin Anna.",
+              "correct_sentence": "Das ist Anna.",
+              "hint_en": "This is Anna"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Guten Morgen", "en": "Good morning" },
+                { "de": "Guten Abend", "en": "Good evening" }
+              ]
+            }
+          ]
+        },
+
+        {
+          "set_number": 3,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'Bitte' in English?",
+              "options": ["Please", "Thanks", "Hello", "Bye"],
+              "correct": "Please"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all polite words:",
+              "options": ["Bitte", "Danke", "Auto", "Haus"],
+              "correct": ["Bitte", "Danke"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Danke' means 'Thank you'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Ich ___ müde.",
+              "correct": "bin"
+            },
+            {
+              "type": "fill_options",
+              "question": "Du ___ freundlich.",
+              "options": ["bin", "bist", "ist", "sind"],
+              "correct": "bist"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Du", "bist", "nett"],
+              "correct_order": ["Du", "bist", "nett"],
+              "hint_en": "You are nice"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Du bin nett.",
+              "correct_sentence": "Du bist nett.",
+              "hint_en": "You are nice"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Bitte", "en": "Please" },
+                { "de": "Danke", "en": "Thank you" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "level": 2,
+      "sets": [
+        {
+          "set_number": 1,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "Was ist 'Wie heißt du?' in English?",
+              "options": ["How are you?", "What is your name?", "Where are you?", "Who are you?"],
+              "correct": "What is your name?"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all questions:",
+              "options": ["Wie heißt du?", "Woher kommst du?", "Haus", "Auto"],
+              "correct": ["Wie heißt du?", "Woher kommst du?"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Ich heiße Max' means 'My name is Max'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Ich ___ Max.",
+              "correct": "heiße"
+            },
+            {
+              "type": "fill_options",
+              "question": "Wie ___ du?",
+              "options": ["heißt", "heiße", "heißt", "heißen"],
+              "correct": "heißt"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Wie", "heißt", "du"],
+              "correct_order": ["Wie", "heißt", "du"],
+              "hint_en": "What is your name?"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Ich heißt Anna.",
+              "correct_sentence": "Ich heiße Anna.",
+              "hint_en": "My name is Anna"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Name", "en": "name" },
+                { "de": "Alter", "en": "age" }
+              ]
+            }
+          ]
+        },
+
+        {
+          "set_number": 2,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "Was ist 'Woher kommst du?' in English?",
+              "options": ["Where do you live?", "Where are you from?", "Who are you?", "How old are you?"],
+              "correct": "Where are you from?"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all countries:",
+              "options": ["Deutschland", "Indien", "Haus", "Auto"],
+              "correct": ["Deutschland", "Indien"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Ich komme aus Indien' means 'I come from India'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Ich ___ aus Deutschland.",
+              "correct": "komme"
+            },
+            {
+              "type": "fill_options",
+              "question": "Woher ___ du?",
+              "options": ["komme", "kommst", "kommt", "kommen"],
+              "correct": "kommst"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Ich", "komme", "aus", "Berlin"],
+              "correct_order": ["Ich", "komme", "aus", "Berlin"],
+              "hint_en": "I come from Berlin"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Ich kommt aus Indien.",
+              "correct_sentence": "Ich komme aus Indien.",
+              "hint_en": "I come from India"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Deutschland", "en": "Germany" },
+                { "de": "Indien", "en": "India" }
+              ]
+            }
+          ]
+        },
+
+        {
+          "set_number": 3,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "Was ist 'Wie alt bist du?' in English?",
+              "options": ["Where are you from?", "How old are you?", "What is your name?", "Where do you live?"],
+              "correct": "How old are you?"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all numbers:",
+              "options": ["eins", "zwei", "Haus", "Auto"],
+              "correct": ["eins", "zwei"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Ich bin 20 Jahre alt' means 'I am 20 years old'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Ich ___ 18 Jahre alt.",
+              "correct": "bin"
+            },
+            {
+              "type": "fill_options",
+              "question": "Du ___ 25 Jahre alt.",
+              "options": ["bin", "bist", "ist", "sind"],
+              "correct": "bist"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Ich", "bin", "20", "Jahre", "alt"],
+              "correct_order": ["Ich", "bin", "20", "Jahre", "alt"],
+              "hint_en": "I am 20 years old"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Ich bist 18 Jahre alt.",
+              "correct_sentence": "Ich bin 18 Jahre alt.",
+              "hint_en": "I am 18 years old"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "eins", "en": "one" },
+                { "de": "drei", "en": "three" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "level": 3,
+      "sets": [
+        {
+          "set_number": 1,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "Was ist 'Where do you live?' auf Deutsch?",
+              "options": ["Woher kommst du?", "Wo wohnst du?", "Wie heißt du?", "Wie alt bist du?"],
+              "correct": "Wo wohnst du?"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all languages:",
+              "options": ["Deutsch", "Englisch", "Auto", "Haus"],
+              "correct": ["Deutsch", "Englisch"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Ich wohne in Berlin' means 'I live in Berlin'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Ich ___ in Delhi.",
+              "correct": "wohne"
+            },
+            {
+              "type": "fill_options",
+              "question": "Wo ___ du?",
+              "options": ["wohne", "wohnst", "wohnt", "wohnen"],
+              "correct": "wohnst"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Ich", "wohne", "in", "Mumbai"],
+              "correct_order": ["Ich", "wohne", "in", "Mumbai"],
+              "hint_en": "I live in Mumbai"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Ich wohnst in Delhi.",
+              "correct_sentence": "Ich wohne in Delhi.",
+              "hint_en": "I live in Delhi"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Deutsch", "en": "German" },
+                { "de": "Englisch", "en": "English" }
+              ]
+            }
+          ]
+        },
+
+        {
+          "set_number": 2,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'E-Mail-Adresse' in English?",
+              "options": ["Phone number", "Email address", "Name", "City"],
+              "correct": "Email address"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all contact words:",
+              "options": ["Telefonnummer", "E-Mail", "Haus", "Auto"],
+              "correct": ["Telefonnummer", "E-Mail"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Telefonnummer' means 'phone number'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Meine ___ ist 12345.",
+              "correct": "Nummer"
+            },
+            {
+              "type": "fill_options",
+              "question": "Meine E-Mail ___ max@test.com.",
+              "options": ["ist", "bin", "bist", "sind"],
+              "correct": "ist"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Meine", "Nummer", "ist", "12345"],
+              "correct_order": ["Meine", "Nummer", "ist", "12345"],
+              "hint_en": "My number is 12345"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Meine Nummer sind 12345.",
+              "correct_sentence": "Meine Nummer ist 12345.",
+              "hint_en": "My number is 12345"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Telefon", "en": "phone" },
+                { "de": "E-Mail", "en": "email" }
+              ]
+            }
+          ]
+        },
+
+        {
+          "set_number": 3,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'buchstabieren' in English?",
+              "options": ["to read", "to spell", "to write", "to speak"],
+              "correct": "to spell"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all letters:",
+              "options": ["A", "B", "Haus", "Auto"],
+              "correct": ["A", "B"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Name buchstabieren' means 'to spell a name'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Ich ___ meinen Namen.",
+              "correct": "buchstabiere"
+            },
+            {
+              "type": "fill_options",
+              "question": "Du ___ deinen Namen.",
+              "options": ["buchstabiere", "buchstabierst", "buchstabiert", "buchstabieren"],
+              "correct": "buchstabierst"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Ich", "buchstabiere", "meinen", "Namen"],
+              "correct_order": ["Ich", "buchstabiere", "meinen", "Namen"],
+              "hint_en": "I spell my name"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Ich buchstabierst meinen Namen.",
+              "correct_sentence": "Ich buchstabiere meinen Namen.",
+              "hint_en": "I spell my name"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "A", "en": "A" },
+                { "de": "B", "en": "B" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "level": 4,
+      "sets": [
+        {
+          "set_number": 1,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'Ich spreche Deutsch' in English?",
+              "options": ["I learn German", "I speak German", "I write German", "I read German"],
+              "correct": "I speak German"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all languages:",
+              "options": ["Französisch", "Spanisch", "Auto", "Haus"],
+              "correct": ["Französisch", "Spanisch"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Ich spreche Englisch' means 'I speak English'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Ich ___ Englisch.",
+              "correct": "spreche"
+            },
+            {
+              "type": "fill_options",
+              "question": "Du ___ Deutsch.",
+              "options": ["spreche", "sprichst", "spricht", "sprechen"],
+              "correct": "sprichst"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Ich", "spreche", "Hindi"],
+              "correct_order": ["Ich", "spreche", "Hindi"],
+              "hint_en": "I speak Hindi"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Ich sprichst Deutsch.",
+              "correct_sentence": "Ich spreche Deutsch.",
+              "hint_en": "I speak German"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Deutsch", "en": "German" },
+                { "de": "Spanisch", "en": "Spanish" }
+              ]
+            }
+          ]
+        },
+
+        {
+          "set_number": 2,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'Telefonnummer' in English?",
+              "options": ["Email", "Phone number", "Address", "Name"],
+              "correct": "Phone number"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all personal info:",
+              "options": ["Name", "Alter", "Auto", "Haus"],
+              "correct": ["Name", "Alter"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Alter' means 'age'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Mein Name ___ Anna.",
+              "correct": "ist"
+            },
+            {
+              "type": "fill_options",
+              "question": "Ich ___ 22 Jahre alt.",
+              "options": ["bin", "bist", "ist", "sind"],
+              "correct": "bin"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Mein", "Name", "ist", "Max"],
+              "correct_order": ["Mein", "Name", "ist", "Max"],
+              "hint_en": "My name is Max"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Mein Name bin Max.",
+              "correct_sentence": "Mein Name ist Max.",
+              "hint_en": "My name is Max"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Name", "en": "name" },
+                { "de": "Nummer", "en": "number" }
+              ]
+            }
+          ]
+        },
+
+        {
+          "set_number": 3,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'Ich komme aus Indien' in English?",
+              "options": ["I live in India", "I come from India", "I go to India", "I like India"],
+              "correct": "I come from India"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all cities:",
+              "options": ["Berlin", "Delhi", "Haus", "Auto"],
+              "correct": ["Berlin", "Delhi"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Berlin' is a city.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Ich ___ aus Berlin.",
+              "correct": "komme"
+            },
+            {
+              "type": "fill_options",
+              "question": "Du ___ aus Indien.",
+              "options": ["komme", "kommst", "kommt", "kommen"],
+              "correct": "kommst"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Ich", "komme", "aus", "Delhi"],
+              "correct_order": ["Ich", "komme", "aus", "Delhi"],
+              "hint_en": "I come from Delhi"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Du komme aus Indien.",
+              "correct_sentence": "Du kommst aus Indien.",
+              "hint_en": "You come from India"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Berlin", "en": "Berlin" },
+                { "de": "Delhi", "en": "Delhi" }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "level": 5,
+      "sets": [
+        {
+          "set_number": 1,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'formal you' in German?",
+              "options": ["du", "er", "Sie", "wir"],
+              "correct": "Sie"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all pronouns:",
+              "options": ["ich", "du", "Haus", "Auto"],
+              "correct": ["ich", "du"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Sie' is formal.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Wie heißen ___?",
+              "correct": "Sie"
+            },
+            {
+              "type": "fill_options",
+              "question": "___ sind Sie?",
+              "options": ["Wer", "Wo", "Was", "Wie"],
+              "correct": "Wer"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Wie", "heißen", "Sie"],
+              "correct_order": ["Wie", "heißen", "Sie"],
+              "hint_en": "What is your name? (formal)"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Wie heißt Sie?",
+              "correct_sentence": "Wie heißen Sie?",
+              "hint_en": "What is your name?"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "du", "en": "you (informal)" },
+                { "de": "Sie", "en": "you (formal)" }
+              ]
+            }
+          ]
+        },
+
+        {
+          "set_number": 2,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'alphabet' in German?",
+              "options": ["Zahl", "Alphabet", "Wort", "Name"],
+              "correct": "Alphabet"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all letters:",
+              "options": ["C", "D", "Haus", "Auto"],
+              "correct": ["C", "D"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Buchstabe' means 'letter'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Das ist ein ___.",
+              "correct": "Buchstabe"
+            },
+            {
+              "type": "fill_options",
+              "question": "Ich ___ A.",
+              "options": ["sage", "sagst", "sagt", "sagen"],
+              "correct": "sage"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Das", "ist", "ein", "Buchstabe"],
+              "correct_order": ["Das", "ist", "ein", "Buchstabe"],
+              "hint_en": "This is a letter"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Das sind ein Buchstabe.",
+              "correct_sentence": "Das ist ein Buchstabe.",
+              "hint_en": "This is a letter"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "C", "en": "C" },
+                { "de": "D", "en": "D" }
+              ]
+            }
+          ]
+        },
+
+        {
+          "set_number": 3,
+          "questions": [
+            {
+              "type": "mcq_single",
+              "question": "What is 'email' in German?",
+              "options": ["Telefon", "E-Mail", "Name", "Adresse"],
+              "correct": "E-Mail"
+            },
+            {
+              "type": "mcq_multi",
+              "question": "Select all contact info:",
+              "options": ["Adresse", "Nummer", "Auto", "Haus"],
+              "correct": ["Adresse", "Nummer"]
+            },
+            {
+              "type": "true_false",
+              "question": "'Adresse' means 'address'.",
+              "correct": true
+            },
+            {
+              "type": "fill_typing",
+              "question": "Meine Adresse ___ Berlin.",
+              "correct": "ist"
+            },
+            {
+              "type": "fill_options",
+              "question": "Ich ___ eine E-Mail.",
+              "options": ["habe", "hast", "hat", "haben"],
+              "correct": "habe"
+            },
+            {
+              "type": "sentence_ordering",
+              "words": ["Ich", "habe", "eine", "E-Mail"],
+              "correct_order": ["Ich", "habe", "eine", "E-Mail"],
+              "hint_en": "I have an email"
+            },
+            {
+              "type": "sentence_correction",
+              "incorrect_sentence": "Ich hat eine E-Mail.",
+              "correct_sentence": "Ich habe eine E-Mail.",
+              "hint_en": "I have an email"
+            },
+            {
+              "type": "matching",
+              "pairs": [
+                { "de": "Adresse", "en": "address" },
+                { "de": "Nummer", "en": "number" }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

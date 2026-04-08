@@ -1,0 +1,678 @@
+{
+  "chapter_name": "Greetings & Introductions",
+  "description": "A1 flashcards for greetings, introductions, personal information, numbers, and basic communication",
+  "cards": [
+    {
+      "word": "hallo",
+      "meaning": "hello",
+      "sample_sentence": "Hallo! Wie geht es dir?",
+      "image_name": "hallo.svg"
+    },
+    {
+      "word": "guten Morgen",
+      "meaning": "good morning",
+      "sample_sentence": "Guten Morgen! Ich bin Anna.",
+      "image_name": "guten_morgen.svg"
+    },
+    {
+      "word": "guten Tag",
+      "meaning": "good day",
+      "sample_sentence": "Guten Tag, Herr Müller.",
+      "image_name": "guten_tag.svg"
+    },
+    {
+      "word": "guten Abend",
+      "meaning": "good evening",
+      "sample_sentence": "Guten Abend! Wie geht es Ihnen?",
+      "image_name": "guten_abend.svg"
+    },
+    {
+      "word": "tschüss",
+      "meaning": "bye",
+      "sample_sentence": "Tschüss! Bis morgen.",
+      "image_name": "tschuess.svg"
+    },
+    {
+      "word": "auf Wiedersehen",
+      "meaning": "goodbye",
+      "sample_sentence": "Auf Wiedersehen, Frau Meier.",
+      "image_name": "auf_wiedersehen.svg"
+    },
+    {
+      "word": "bis morgen",
+      "meaning": "see you tomorrow",
+      "sample_sentence": "Bis morgen, Paul!",
+      "image_name": "bis_morgen.svg"
+    },
+    {
+      "word": "bis bald",
+      "meaning": "see you soon",
+      "sample_sentence": "Bis bald, Anna!",
+      "image_name": "bis_bald.svg"
+    },
+    {
+      "word": "der Name",
+      "meaning": "name",
+      "sample_sentence": "Mein Name ist Lara.",
+      "image_name": "name.svg"
+    },
+    {
+      "word": "ich",
+      "meaning": "I",
+      "sample_sentence": "Ich bin Max.",
+      "image_name": "ich.svg"
+    },
+    {
+      "word": "sein",
+      "meaning": "to be",
+      "sample_sentence": "Ich bin Student.",
+      "image_name": "sein.svg"
+    },
+    {
+      "word": "heißen",
+      "meaning": "to be called",
+      "sample_sentence": "Ich heiße Tom.",
+      "image_name": "heissen.svg"
+    },
+    {
+      "word": "wie",
+      "meaning": "how",
+      "sample_sentence": "Wie heißt du?",
+      "image_name": "wie.svg"
+    },
+    {
+      "word": "du",
+      "meaning": "you (informal)",
+      "sample_sentence": "Wo wohnst du?",
+      "image_name": "du.svg"
+    },
+    {
+      "word": "Sie",
+      "meaning": "you (formal)",
+      "sample_sentence": "Wie heißen Sie?",
+      "image_name": "sie_formal.svg"
+    },
+    {
+      "word": "das ist",
+      "meaning": "this is",
+      "sample_sentence": "Das ist mein Freund.",
+      "image_name": "das_ist.svg"
+    },
+    {
+      "word": "mein",
+      "meaning": "my",
+      "sample_sentence": "Das ist mein Name.",
+      "image_name": "mein.svg"
+    },
+    {
+      "word": "die Person",
+      "meaning": "person",
+      "sample_sentence": "Die Person ist nett.",
+      "image_name": "person.svg"
+    },
+    {
+      "word": "woher",
+      "meaning": "where from",
+      "sample_sentence": "Woher kommst du?",
+      "image_name": "woher.svg"
+    },
+    {
+      "word": "kommen",
+      "meaning": "to come",
+      "sample_sentence": "Ich komme aus Indien.",
+      "image_name": "kommen.svg"
+    },
+    {
+      "word": "aus",
+      "meaning": "from",
+      "sample_sentence": "Ich komme aus Berlin.",
+      "image_name": "aus.svg"
+    },
+    {
+      "word": "das Land",
+      "meaning": "country",
+      "sample_sentence": "Deutschland ist ein Land.",
+      "image_name": "land.svg"
+    },
+    {
+      "word": "wie alt",
+      "meaning": "how old",
+      "sample_sentence": "Wie alt bist du?",
+      "image_name": "wie_alt.svg"
+    },
+    {
+      "word": "alt",
+      "meaning": "old",
+      "sample_sentence": "Ich bin 20 Jahre alt.",
+      "image_name": "alt.svg"
+    },
+    {
+      "word": "die Zahl",
+      "meaning": "number",
+      "sample_sentence": "Die Zahl ist groß.",
+      "image_name": "zahl.svg"
+    },
+    {
+      "word": "null",
+      "meaning": "zero",
+      "sample_sentence": "Null ist eine Zahl.",
+      "image_name": "null.svg"
+    },
+    {
+      "word": "eins",
+      "meaning": "one",
+      "sample_sentence": "Ich habe eins.",
+      "image_name": "eins.svg"
+    },
+    {
+      "word": "zwei",
+      "meaning": "two",
+      "sample_sentence": "Ich habe zwei Bücher.",
+      "image_name": "zwei.svg"
+    },
+    {
+      "word": "drei",
+      "meaning": "three",
+      "sample_sentence": "Drei Kinder spielen.",
+      "image_name": "drei.svg"
+    },
+    {
+      "word": "vier",
+      "meaning": "four",
+      "sample_sentence": "Vier Stühle sind hier.",
+      "image_name": "vier.svg"
+    },
+    {
+      "word": "fünf",
+      "meaning": "five",
+      "sample_sentence": "Ich habe fünf Euro.",
+      "image_name": "fuenf.svg"
+    },
+    {
+      "word": "sechs",
+      "meaning": "six",
+      "sample_sentence": "Sechs Tage arbeiten wir.",
+      "image_name": "sechs.svg"
+    },
+    {
+      "word": "sieben",
+      "meaning": "seven",
+      "sample_sentence": "Sieben ist meine Zahl.",
+      "image_name": "sieben.svg"
+    },
+    {
+      "word": "acht",
+      "meaning": "eight",
+      "sample_sentence": "Acht Leute sind hier.",
+      "image_name": "acht.svg"
+    },
+    {
+      "word": "neun",
+      "meaning": "nine",
+      "sample_sentence": "Neun ist groß.",
+      "image_name": "neun.svg"
+    },
+    {
+      "word": "zehn",
+      "meaning": "ten",
+      "sample_sentence": "Zehn Finger habe ich.",
+      "image_name": "zehn.svg"
+    },
+    {
+      "word": "das Alphabet",
+      "meaning": "alphabet",
+      "sample_sentence": "Das Alphabet ist einfach.",
+      "image_name": "alphabet.svg"
+    },
+    {
+      "word": "der Buchstabe",
+      "meaning": "letter",
+      "sample_sentence": "A ist ein Buchstabe.",
+      "image_name": "buchstabe.svg"
+    },
+    {
+      "word": "buchstabieren",
+      "meaning": "to spell",
+      "sample_sentence": "Ich buchstabiere meinen Namen.",
+      "image_name": "buchstabieren.svg"
+    },
+    {
+      "word": "der Name buchstabieren",
+      "meaning": "to spell a name",
+      "sample_sentence": "Ich kann meinen Namen buchstabieren.",
+      "image_name": "name_buchstabieren.svg"
+    },
+    {
+      "word": "die Telefonnummer",
+      "meaning": "phone number",
+      "sample_sentence": "Meine Telefonnummer ist neu.",
+      "image_name": "telefonnummer.svg"
+    },
+    {
+      "word": "die Nummer",
+      "meaning": "number",
+      "sample_sentence": "Die Nummer ist richtig.",
+      "image_name": "nummer.svg"
+    },
+    {
+      "word": "sagen",
+      "meaning": "to say",
+      "sample_sentence": "Ich sage meine Nummer.",
+      "image_name": "sagen.svg"
+    },
+    {
+      "word": "die E-Mail",
+      "meaning": "email",
+      "sample_sentence": "Ich schreibe eine E-Mail.",
+      "image_name": "email.svg"
+    },
+    {
+      "word": "die Adresse",
+      "meaning": "address",
+      "sample_sentence": "Meine Adresse ist kurz.",
+      "image_name": "adresse.svg"
+    },
+    {
+      "word": "wohnen",
+      "meaning": "to live",
+      "sample_sentence": "Ich wohne in Berlin.",
+      "image_name": "wohnen.svg"
+    },
+    {
+      "word": "in",
+      "meaning": "in",
+      "sample_sentence": "Ich wohne in Deutschland.",
+      "image_name": "in.svg"
+    },
+    {
+      "word": "sprechen",
+      "meaning": "to speak",
+      "sample_sentence": "Ich spreche Deutsch.",
+      "image_name": "sprechen.svg"
+    },
+    {
+      "word": "die Sprache",
+      "meaning": "language",
+      "sample_sentence": "Deutsch ist eine Sprache.",
+      "image_name": "sprache.svg"
+    },
+    {
+      "word": "Deutsch",
+      "meaning": "German",
+      "sample_sentence": "Ich spreche Deutsch.",
+      "image_name": "deutsch.svg"
+    },
+    {
+      "word": "Englisch",
+      "meaning": "English",
+      "sample_sentence": "Ich spreche Englisch.",
+      "image_name": "englisch.svg"
+    },
+    {
+      "word": "Indien",
+      "meaning": "India",
+      "sample_sentence": "Ich komme aus Indien.",
+      "image_name": "indien.svg"
+    },
+    {
+      "word": "Deutschland",
+      "meaning": "Germany",
+      "sample_sentence": "Deutschland ist schön.",
+      "image_name": "deutschland.svg"
+    },
+    {
+      "word": "der Freund",
+      "meaning": "friend",
+      "sample_sentence": "Das ist mein Freund.",
+      "image_name": "freund.svg"
+    },
+    {
+      "word": "die Freundin",
+      "meaning": "female friend",
+      "sample_sentence": "Das ist meine Freundin.",
+      "image_name": "freundin.svg"
+    },
+    {
+      "word": "lernen",
+      "meaning": "to learn",
+      "sample_sentence": "Ich lerne Deutsch.",
+      "image_name": "lernen.svg"
+    },
+    {
+      "word": "der Vorname",
+      "meaning": "first name",
+      "sample_sentence": "Mein Vorname ist Ali.",
+      "image_name": "vorname.svg"
+    },
+    {
+      "word": "der Nachname",
+      "meaning": "last name",
+      "sample_sentence": "Mein Nachname ist Khan.",
+      "image_name": "nachname.svg"
+    },
+    {
+      "word": "der Mann",
+      "meaning": "man",
+      "sample_sentence": "Der Mann ist freundlich.",
+      "image_name": "mann.svg"
+    },
+    {
+      "word": "die Frau",
+      "meaning": "woman",
+      "sample_sentence": "Die Frau heißt Anna.",
+      "image_name": "frau.svg"
+    },
+    {
+      "word": "das Kind",
+      "meaning": "child",
+      "sample_sentence": "Das Kind ist klein.",
+      "image_name": "kind.svg"
+    },
+    {
+      "word": "der Junge",
+      "meaning": "boy",
+      "sample_sentence": "Der Junge spielt.",
+      "image_name": "junge.svg"
+    },
+    {
+      "word": "das Mädchen",
+      "meaning": "girl",
+      "sample_sentence": "Das Mädchen heißt Mia.",
+      "image_name": "maedchen.svg"
+    },
+    {
+      "word": "wer",
+      "meaning": "who",
+      "sample_sentence": "Wer bist du?",
+      "image_name": "wer.svg"
+    },
+    {
+      "word": "was",
+      "meaning": "what",
+      "sample_sentence": "Was ist das?",
+      "image_name": "was.svg"
+    },
+    {
+      "word": "wo",
+      "meaning": "where",
+      "sample_sentence": "Wo wohnst du?",
+      "image_name": "wo.svg"
+    },
+    {
+      "word": "die Stadt",
+      "meaning": "city",
+      "sample_sentence": "Die Stadt ist groß.",
+      "image_name": "stadt.svg"
+    },
+    {
+      "word": "das Haus",
+      "meaning": "house",
+      "sample_sentence": "Ich wohne in einem Haus.",
+      "image_name": "haus.svg"
+    },
+    {
+      "word": "die Straße",
+      "meaning": "street",
+      "sample_sentence": "Die Straße ist lang.",
+      "image_name": "strasse.svg"
+    },
+    {
+      "word": "die Wohnung",
+      "meaning": "apartment",
+      "sample_sentence": "Meine Wohnung ist klein.",
+      "image_name": "wohnung.svg"
+    },
+    {
+      "word": "hier",
+      "meaning": "here",
+      "sample_sentence": "Ich bin hier.",
+      "image_name": "hier.svg"
+    },
+    {
+      "word": "dort",
+      "meaning": "there",
+      "sample_sentence": "Er ist dort.",
+      "image_name": "dort.svg"
+    },
+    {
+      "word": "auch",
+      "meaning": "also",
+      "sample_sentence": "Ich komme auch aus Indien.",
+      "image_name": "auch.svg"
+    },
+    {
+      "word": "und",
+      "meaning": "and",
+      "sample_sentence": "Ich spreche Deutsch und Englisch.",
+      "image_name": "und.svg"
+    },
+    {
+      "word": "oder",
+      "meaning": "or",
+      "sample_sentence": "Tee oder Kaffee?",
+      "image_name": "oder.svg"
+    },
+    {
+      "word": "ja",
+      "meaning": "yes",
+      "sample_sentence": "Ja, ich bin hier.",
+      "image_name": "ja.svg"
+    },
+    {
+      "word": "nein",
+      "meaning": "no",
+      "sample_sentence": "Nein, ich komme nicht.",
+      "image_name": "nein.svg"
+    },
+    {
+      "word": "bitte",
+      "meaning": "please",
+      "sample_sentence": "Bitte sagen Sie Ihren Namen.",
+      "image_name": "bitte.svg"
+    },
+    {
+      "word": "danke",
+      "meaning": "thank you",
+      "sample_sentence": "Danke für die Hilfe.",
+      "image_name": "danke.svg"
+    },
+    {
+      "word": "vielen Dank",
+      "meaning": "many thanks",
+      "sample_sentence": "Vielen Dank, Herr Müller.",
+      "image_name": "vielen_dank.svg"
+    },
+    {
+      "word": "gern",
+      "meaning": "gladly",
+      "sample_sentence": "Ich helfe gern.",
+      "image_name": "gern.svg"
+    },
+    {
+      "word": "die Hilfe",
+      "meaning": "help",
+      "sample_sentence": "Die Hilfe ist gut.",
+      "image_name": "hilfe.svg"
+    },
+    {
+      "word": "fragen",
+      "meaning": "to ask",
+      "sample_sentence": "Ich frage den Lehrer.",
+      "image_name": "fragen.svg"
+    },
+    {
+      "word": "antworten",
+      "meaning": "to answer",
+      "sample_sentence": "Ich antworte schnell.",
+      "image_name": "antworten.svg"
+    },
+    {
+      "word": "der Lehrer",
+      "meaning": "teacher",
+      "sample_sentence": "Der Lehrer ist nett.",
+      "image_name": "lehrer.svg"
+    },
+    {
+      "word": "die Lehrerin",
+      "meaning": "female teacher",
+      "sample_sentence": "Die Lehrerin spricht Deutsch.",
+      "image_name": "lehrerin.svg"
+    },
+    {
+      "word": "lernen Deutsch",
+      "meaning": "to learn German",
+      "sample_sentence": "Ich lerne Deutsch jeden Tag.",
+      "image_name": "lernen_deutsch.svg"
+    },
+    {
+      "word": "die Klasse",
+      "meaning": "class",
+      "sample_sentence": "Die Klasse ist groß.",
+      "image_name": "klasse.svg"
+    },
+    {
+      "word": "der Student",
+      "meaning": "student",
+      "sample_sentence": "Der Student lernt viel.",
+      "image_name": "student.svg"
+    },
+    {
+      "word": "die Studentin",
+      "meaning": "female student",
+      "sample_sentence": "Die Studentin liest ein Buch.",
+      "image_name": "studentin.svg"
+    },
+    {
+      "word": "arbeiten",
+      "meaning": "to work",
+      "sample_sentence": "Ich arbeite hier.",
+      "image_name": "arbeiten.svg"
+    },
+    {
+      "word": "der Job",
+      "meaning": "job",
+      "sample_sentence": "Mein Job ist interessant.",
+      "image_name": "job.svg"
+    },
+    {
+      "word": "der Tag",
+      "meaning": "day",
+      "sample_sentence": "Der Tag ist lang.",
+      "image_name": "tag.svg"
+    },
+    {
+      "word": "die Woche",
+      "meaning": "week",
+      "sample_sentence": "Die Woche hat sieben Tage.",
+      "image_name": "woche.svg"
+    },
+    {
+      "word": "heute",
+      "meaning": "today",
+      "sample_sentence": "Heute lerne ich Deutsch.",
+      "image_name": "heute.svg"
+    },
+    {
+      "word": "morgen",
+      "meaning": "tomorrow",
+      "sample_sentence": "Morgen arbeite ich.",
+      "image_name": "morgen.svg"
+    },
+    {
+      "word": "jetzt",
+      "meaning": "now",
+      "sample_sentence": "Ich bin jetzt hier.",
+      "image_name": "jetzt.svg"
+    },
+    {
+      "word": "später",
+      "meaning": "later",
+      "sample_sentence": "Ich komme später.",
+      "image_name": "spaeter.svg"
+    },
+    {
+      "word": "früh",
+      "meaning": "early",
+      "sample_sentence": "Ich komme früh.",
+      "image_name": "frueh.svg"
+    },
+    {
+      "word": "spät",
+      "meaning": "late",
+      "sample_sentence": "Es ist spät.",
+      "image_name": "spaet.svg"
+    },
+    {
+      "word": "die Uhr",
+      "meaning": "clock",
+      "sample_sentence": "Die Uhr zeigt drei Uhr.",
+      "image_name": "uhr.svg"
+    },
+    {
+      "word": "die Minute",
+      "meaning": "minute",
+      "sample_sentence": "Eine Minute bitte.",
+      "image_name": "minute.svg"
+    },
+    {
+      "word": "die Stunde",
+      "meaning": "hour",
+      "sample_sentence": "Eine Stunde lernen wir.",
+      "image_name": "stunde.svg"
+    },
+    {
+      "word": "die Zeit",
+      "meaning": "time",
+      "sample_sentence": "Die Zeit ist wichtig.",
+      "image_name": "zeit.svg"
+    },
+    {
+      "word": "viel",
+      "meaning": "much",
+      "sample_sentence": "Ich habe viel Zeit.",
+      "image_name": "viel.svg"
+    },
+    {
+      "word": "wenig",
+      "meaning": "little",
+      "sample_sentence": "Ich habe wenig Zeit.",
+      "image_name": "wenig.svg"
+    },
+    {
+      "word": "gut",
+      "meaning": "good",
+      "sample_sentence": "Das ist gut.",
+      "image_name": "gut.svg"
+    },
+    {
+      "word": "schlecht",
+      "meaning": "bad",
+      "sample_sentence": "Das ist schlecht.",
+      "image_name": "schlecht.svg"
+    },
+    {
+      "word": "groß",
+      "meaning": "big",
+      "sample_sentence": "Das Haus ist groß.",
+      "image_name": "gross.svg"
+    },
+    {
+      "word": "klein",
+      "meaning": "small",
+      "sample_sentence": "Die Wohnung ist klein.",
+      "image_name": "klein.svg"
+    },
+    {
+      "word": "richtig",
+      "meaning": "correct",
+      "sample_sentence": "Die Antwort ist richtig.",
+      "image_name": "richtig.svg"
+    },
+    {
+      "word": "falsch",
+      "meaning": "wrong",
+      "sample_sentence": "Die Antwort ist falsch.",
+      "image_name": "falsch.svg"
+    }
+  ]
+}

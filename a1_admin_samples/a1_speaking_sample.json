@@ -1,0 +1,30 @@
+{
+  "chapter_name": "Begrüßung (Greetings) - Speaking",
+  "description": "Practice pronouncing simple greetings and basic questions in German. Teacher style.",
+  "content": [
+    {
+      "text_de": "Hallo Nina.",
+      "text_en": "Hello Nina."
+    },
+    {
+      "text_de": "Hallo Niklas.",
+      "text_en": "Hello Niklas."
+    },
+    {
+      "text_de": "Wie geht's?",
+      "text_en": "How are you?"
+    },
+    {
+      "text_de": "Danke, sehr gut.",
+      "text_en": "Thanks, very well."
+    },
+    {
+      "text_de": "Und dir?",
+      "text_en": "And you?"
+    },
+    {
+      "text_de": "Ganz gut, danke.",
+      "text_en": "Quite well, thanks."
+    }
+  ]
+}

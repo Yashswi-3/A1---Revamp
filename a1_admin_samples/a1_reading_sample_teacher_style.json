@@ -1,0 +1,52 @@
+{
+  "topic_name": "Ein Schultag in Berlin",
+  "contents": [
+    {
+      "type": "email",
+      "title": "E-Mail von Lea",
+      "content": "Hallo Amir,\n\nich gehe in Berlin in die Sprachschule. Mein Unterricht beginnt um 8 Uhr. In der Pause trinke ich Tee und esse ein Brot. Nach dem Unterricht mache ich Hausaufgaben in der Bibliothek. Am Abend rufe ich meine Familie an.\n\nViele Gruesse,\nLea\n\nHeute lerne ich ##Deutsch(language)## mit meinem ##*der* Lehrer(teacher)##.",
+      "questions": [
+        {
+          "type": "true_false",
+          "question": "Leas Unterricht beginnt um 8 Uhr.",
+          "correct": true
+        },
+        {
+          "type": "mcq_single",
+          "question": "Wo macht Lea nach dem Unterricht Hausaufgaben?",
+          "options": ["Im Park", "In der Bibliothek", "Im Cafe", "Zu Hause"],
+          "correct": "In der Bibliothek"
+        },
+        {
+          "type": "fill_typing",
+          "question": "In der Pause trinkt Lea _____.",
+          "correct": "Tee"
+        }
+      ]
+    },
+    {
+      "type": "sms",
+      "title": "Nachricht von Amir",
+      "content": "Hi Lea,\n\nich komme heute spaeter. Der Bus hat Verspaetung. Kannst du bitte den Raum 3 reservieren? Ich bringe auch das neue ##*das* Buch(book)## fuer den Kurs mit. Bis gleich!",
+      "questions": [
+        {
+          "type": "true_false",
+          "question": "Amir kommt heute frueher.",
+          "correct": false
+        },
+        {
+          "type": "fill_options",
+          "question": "Amir bringt ein neues ____ mit.",
+          "options": ["Heft", "Buch", "Tablet", "Ticket"],
+          "correct": "Buch"
+        },
+        {
+          "type": "sentence_correction",
+          "question": "Korrigiere den Satz: Ich komme heute spaeter nicht.",
+          "correct_sentence": "Ich komme heute nicht spaeter.",
+          "correct": "Ich komme heute nicht spaeter."
+        }
+      ]
+    }
+  ]
+}

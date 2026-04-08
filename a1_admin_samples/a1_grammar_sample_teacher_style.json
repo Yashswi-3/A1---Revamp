@@ -1,0 +1,54 @@
+{
+  "chapter_name": "Im Klassenzimmer - Fragen und Antworten",
+  "explanation": "Im Unterricht benutzen wir oft Fragewoerter und Verbposition. In normalen Aussagen steht das Verb an Position 2. In Ja/Nein-Fragen steht das Verb am Anfang. Bei W-Fragen steht zuerst das Fragewort, dann das Verb.\n\nBeispiele:\n- Ich lerne heute Deutsch.\n- Lernst du heute Deutsch?\n- Was lernst du heute?\n\nMerke:\n- Bei 'nicht' steht die Negation oft am Satzende oder vor dem Teil, den man negieren will.\n- In einfachen A1-Saetzen helfen Zeitwoerter wie heute, morgen, jetzt.",
+  "questions": [
+    {
+      "type": "mcq_single",
+      "question": "Welche Frage ist eine Ja/Nein-Frage?",
+      "options": [
+        "Wo wohnst du?",
+        "Lernst du heute Deutsch?",
+        "Warum bist du spaet?",
+        "Wie heisst dein Lehrer?"
+      ],
+      "correct": "Lernst du heute Deutsch?"
+    },
+    {
+      "type": "true_false",
+      "question": "In einer Ja/Nein-Frage steht das Verb am Anfang.",
+      "correct": true
+    },
+    {
+      "type": "fill_typing",
+      "question": "_____ lernst du heute? (Fragewort)",
+      "correct": "Was"
+    },
+    {
+      "type": "fill_options",
+      "question": "Ich _____ heute im Kurs.",
+      "options": ["bin", "bist", "seid", "sind"],
+      "correct": "bin"
+    },
+    {
+      "type": "sentence_ordering",
+      "words": ["du", "heute", "Lernst", "Deutsch"],
+      "correct_order": ["Lernst", "du", "heute", "Deutsch"],
+      "hint_en": "Are you learning German today?"
+    },
+    {
+      "type": "sentence_correction",
+      "incorrect_sentence": "Ich lernen heute Deutsch.",
+      "correct_sentence": "Ich lerne heute Deutsch.",
+      "hint_en": "Conjugate the verb correctly for ich"
+    },
+    {
+      "type": "matching",
+      "pairs": [
+        { "de": "Wer", "en": "Who" },
+        { "de": "Was", "en": "What" },
+        { "de": "Wo", "en": "Where" },
+        { "de": "Wann", "en": "When" }
+      ]
+    }
+  ]
+}

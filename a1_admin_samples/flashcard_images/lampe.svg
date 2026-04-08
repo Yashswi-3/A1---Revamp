@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#fff7ec"/>
+  <rect x="305" y="80" width="30" height="210" fill="#8f6b3c"/>
+  <path d="M240 80 L400 80 L355 200 L285 200 Z" fill="#f6d06d" stroke="#c8a14a" stroke-width="4"/>
+  <ellipse cx="320" cy="305" rx="95" ry="18" fill="#8f6b3c"/>
+  <text x="320" y="55" text-anchor="middle" font-family="Arial" font-size="36" fill="#5e4325">die Lampe</text>
+</svg>

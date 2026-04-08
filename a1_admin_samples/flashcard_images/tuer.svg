@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420">
+  <rect width="640" height="420" fill="#f2f8f0"/>
+  <rect x="230" y="70" width="180" height="280" fill="#9c6e45" stroke="#6e4a2f" stroke-width="8"/>
+  <circle cx="380" cy="215" r="10" fill="#e7d58a"/>
+  <rect x="250" y="95" width="140" height="230" fill="none" stroke="#b88a5f" stroke-width="4"/>
+  <text x="320" y="50" text-anchor="middle" font-family="Arial" font-size="36" fill="#2f5e2a">die Tur</text>
+</svg>

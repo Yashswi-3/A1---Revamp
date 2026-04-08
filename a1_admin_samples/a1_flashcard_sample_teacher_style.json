@@ -1,0 +1,156 @@
+{
+  "chapter_name": "A1 Testing",
+  "description": "Image-first flashcards for daily home vocabulary",
+  "cards": [
+    {
+      "word": "der Tisch",
+      "meaning": "table",
+      "sample_sentence": "Der Tisch steht in der Kuche.",
+      "image_name": "tisch.svg"
+    },
+    {
+      "word": "die Lampe",
+      "meaning": "lamp",
+      "sample_sentence": "Die Lampe ist neu.",
+      "image_name": "lampe.svg"
+    },
+    {
+      "word": "das Fenster",
+      "meaning": "window",
+      "sample_sentence": "Das Fenster ist offen.",
+      "image_name": "fenster.svg"
+    },
+    {
+      "word": "der Stuhl",
+      "meaning": "chair",
+      "sample_sentence": "Der Stuhl ist aus Holz.",
+      "image_name": "stuhl.svg"
+    },
+    {
+      "word": "die Tur",
+      "meaning": "door",
+      "sample_sentence": "Die Tur ist geschlossen.",
+      "image_name": "tuer.svg"
+    },
+    {
+      "word": "der Schrank",
+      "meaning": "wardrobe",
+      "sample_sentence": "Der Schrank ist groß.",
+      "image_name": "schrank.jpg"
+    },
+    {
+      "word": "das Buch",
+      "meaning": "book",
+      "sample_sentence": "Das Buch liegt auf dem Tisch.",
+      "image_name": "buch.jpg"
+    },
+    {
+      "word": "der Stift",
+      "meaning": "pen/pencil",
+      "sample_sentence": "Ich schreibe mit dem Stift.",
+      "image_name": "stift.jpg"
+    },
+    {
+      "word": "die Tasche",
+      "meaning": "bag",
+      "sample_sentence": "Die Tasche ist schwer.",
+      "image_name": "tasche.jpg"
+    },
+    {
+      "word": "das Handy",
+      "meaning": "cellphone",
+      "sample_sentence": "Mein Handy ist in der Tasche.",
+      "image_name": "handy.jpg"
+    },
+    {
+      "word": "die Uhr",
+      "meaning": "clock",
+      "sample_sentence": "Die Uhr zeigt acht Uhr.",
+      "image_name": "uhr.jpg"
+    },
+    {
+      "word": "das Brot",
+      "meaning": "bread",
+      "sample_sentence": "Ich esse Brot zum Frühstück.",
+      "image_name": "brot.jpg"
+    },
+    {
+      "word": "der Teller",
+      "meaning": "plate",
+      "sample_sentence": "Der Teller ist sauber.",
+      "image_name": "teller.jpg"
+    },
+    {
+      "word": "die Tasse",
+      "meaning": "cup",
+      "sample_sentence": "Die Tasse ist heiß.",
+      "image_name": "tasse.jpg"
+    },
+    {
+      "word": "das Messer",
+      "meaning": "knife",
+      "sample_sentence": "Das Messer liegt neben dem Teller.",
+      "image_name": "messer.jpg"
+    },
+    {
+      "word": "die Gabel",
+      "meaning": "fork",
+      "sample_sentence": "Die Gabel ist aus Metall.",
+      "image_name": "gabel.jpg"
+    },
+    {
+      "word": "der Löffel",
+      "meaning": "spoon",
+      "sample_sentence": "Der Löffel liegt neben der Tasse.",
+      "image_name": "löffel.jpg"
+    },
+    {
+      "word": "die Brille",
+      "meaning": "glasses",
+      "sample_sentence": "Meine Brille ist schwarz.",
+      "image_name": "brille.jpg"
+    },
+    {
+      "word": "das Kissen",
+      "meaning": "pillow",
+      "sample_sentence": "Das Kissen liegt auf dem Bett.",
+      "image_name": "kissen.jpg"
+    },
+    {
+      "word": "der Kamm",
+      "meaning": "comb",
+      "sample_sentence": "Ich habe einen Kamm im Bad.",
+      "image_name": "kamm.jpg"
+    },
+    {
+      "word": "das Auto",
+      "meaning": "car",
+      "sample_sentence": "Das Auto steht vor dem Haus.",
+      "image_name": "auto.jpg"
+    },
+    {
+      "word": "das Wasser",
+      "meaning": "water",
+      "sample_sentence": "Das Wasser ist kalt.",
+      "image_name": "wasser.jpg"
+    },
+    {
+      "word": "der Apfel",
+      "meaning": "apple",
+      "sample_sentence": "Der Apfel ist rot.",
+      "image_name": "apfel.jpg"
+    },
+    {
+      "word": "das Haus",
+      "meaning": "house",
+      "sample_sentence": "Das Haus ist alt.",
+      "image_name": "haus.jpg"
+    },
+    {
+      "word": "die Tür",
+      "meaning": "door",
+      "sample_sentence": "Die Tür ist offen.",
+      "image_name": "tür.jpg"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "chapter_name": "Basics",
+  "explanation": "## Grundlagen (A1/A2)\n\n### 1️⃣ Personalpronomen\nUsed to replace nouns.\n\n- ich (I)\n- du (you - informal)\n- er/sie/es (he/she/it)\n- wir (we)\n- ihr (you all)\n- sie/Sie (they / formal you)\n\nExamples:\n- Ich bin müde.\n- Sie kommt heute.\n\n---\n\n### 2️⃣ W-Questions\nUsed to ask for information.\n\nCommon W-words:\n- Wie (how)\n- Wo (where)\n- Was (what)\n- Wann (when)\n- Warum (why)\n\nStructure:\n👉 W-word + verb + subject\n- Wo wohnst du?\n- Was machst du?\n\n---\n\n### 3️⃣ Yes/No Questions\nUsed for simple confirmation.\n\nStructure:\n👉 Verb + subject\n- Kommst du heute?\n- Hast du Zeit?\n\n🔑 Rule:\nVerb is always in position 1 in Yes/No questions."
+,
+  "questions": [
+    {
+      "type": "mcq_single",
+      "question": "___ bist müde.",
+      "options": ["Ich", "Du", "Er", "Wir"],
+      "correct": "Ich"
+    },
+    {
+      "type": "fill_typing",
+      "question": "___ kommst du? (Where)",
+      "correct": "Woher"
+    },
+    {
+      "type": "true_false",
+      "question": "In yes/no questions, the verb comes first.",
+      "correct": true
+    },
+    {
+      "type": "sentence_ordering",
+      "words": ["wo", "wohnst", "du"],
+      "correct_order": ["wo", "wohnst", "du"],
+      "hint_en": "Where do you live?"
+    },
+    {
+      "type": "sentence_correction",
+      "incorrect_sentence": "Du kommst heute?",
+      "correct_sentence": "Kommst du heute?",
+      "hint_en": "Verb should be first"
+    },
+    {
+      "type": "matching",
+      "pairs": [
+        { "de": "ich", "en": "I" },
+        { "de": "du", "en": "you (informal)" },
+        { "de": "wir", "en": "we" }
+      ]
+    },
+    {
+      "type": "mcq_single",
+      "question": "___ heißt du?",
+      "options": ["Wie", "Wo", "Was", "Wann"],
+      "correct": "Wie"
+    },
+    {
+      "type": "fill_typing",
+      "question": "___ machst du? (What)",
+      "correct": "Was"
+    },
+    {
+      "type": "true_false",
+      "question": "W-questions always start with a verb.",
+      "correct": false
+    },
+    {
+      "type": "sentence_correction",
+      "incorrect_sentence": "Wo du wohnst?",
+      "correct_sentence": "Wo wohnst du?",
+      "hint_en": "Verb comes after W-word"
+    },
+    {
+      "type": "matching",
+      "pairs": [
+        { "de": "wo", "en": "where" },
+        { "de": "was", "en": "what" },
+        { "de": "wie", "en": "how" }
+      ]
+    },
+    {
+      "type": "sentence_ordering",
+      "words": ["kommst", "du", "heute"],
+      "correct_order": ["kommst", "du", "heute"],
+      "hint_en": "Are you coming today?"
+    },
+    {
+      "type": "mcq_single",
+      "question": "___ ist das? (What)",
+      "options": ["Was", "Wo", "Wie", "Wann"],
+      "correct": "Was"
+    },
+    {
+      "type": "fill_typing",
+      "question": "___ bist du? (Who)",
+      "correct": "Wer"
+    },
+    {
+      "type": "true_false",
+      "question": "'Sie' can mean both 'they' and formal 'you'.",
+      "correct": true
+    },
+    {
+      "type": "sentence_correction",
+      "incorrect_sentence": "Was du machst?",
+      "correct_sentence": "Was machst du?",
+      "hint_en": "Verb position is incorrect"
+    },
+    {
+      "type": "matching",
+      "pairs": [
+        { "de": "er", "en": "he" },
+        { "de": "sie", "en": "she/they" },
+        { "de": "es", "en": "it" }
+      ]
+    },
+    {
+      "type": "mcq_single",
+      "question": "___ kommst du? (When)",
+      "options": ["Wann", "Wo", "Wie", "Was"],
+      "correct": "Wann"
+    },
+    {
+      "type": "sentence_ordering",
+      "words": ["was", "machst", "du", "heute"],
+      "correct_order": ["was", "machst", "du", "heute"],
+      "hint_en": "What are you doing today?"
+    },
+    {
+      "type": "fill_typing",
+      "question": "___ hast du Zeit? (Why)",
+      "correct": "Warum"
+    }
+  ]
+}
